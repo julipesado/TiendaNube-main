@@ -1,0 +1,260 @@
+/* variables colores */
+:root {
+    --blanco: #eef5f8;
+    --negro: #1b1e35;
+    --azulOscuro: #0453c2;
+    --azulClaro: #5a87cc;
+    --blancoHober: #eeeeee;
+}
+
+/* reset general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* css general */
+body {
+    background-color: var(--blanco);
+}
+
+.menu {
+    background-color: var(--azulOscuro);
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedor_menu {
+    width: 960px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.contenedor_menu_lista {
+    display: flex;
+    flex-direction: row;
+}
+
+.btn_login {
+    height: 20px;
+    line-height: 3px;
+    margin: 20px 0;
+    padding: 15px 5px;
+    padding-right: 20px;
+    text-decoration: none;
+    color: var(--blanco);
+}
+
+.btn_creation {
+    height: 20px;
+    line-height: 3px;
+    margin: 20px 0;
+    padding: 15px 40px;
+    text-decoration: none;
+    border: 2px solid var(--blanco);
+    border-radius: 50px;
+    color: var(--azulOscuro);
+    background-color: var(--blanco);
+    transition: 0.2s;
+}
+.btn_creation:hover {
+    font-weight: bold;
+    background-color: var(--azulOscuro);
+    color: var(--blanco);
+}
+
+.btn_creation_reverse {
+    height: 20px;
+    line-height: 3px;
+    margin: 20px 0;
+    padding: 15px 40px;
+    text-decoration: none;
+    border: 2px solid var(--azulClaro);
+    border-radius: 50px;
+    color: var(--blanco);
+    background-color: var(--azulOscuro);
+    transition: 0.2s;
+    font-weight: bold;
+}
+.btn_creation_reverse:hover {
+    font-weight: bold;
+    background-color: var(--blanco);
+    color: var(--azulOscuro);
+}
+
+
+.contenedor_menu_img {
+    margin-top: 20px;
+    filter: invert(100%);
+}
+
+.img_user {
+    filter: invert(100%);
+    height: 15px;
+    margin-top: 30px;
+    margin-right: 0;
+}
+
+/*seccion de publicidades azules y blancas*/
+.secction_spot_blue {
+    background-color: var(--azulOscuro);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.secction_spot_white {
+    background-color: var(--blanco);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.secction_spot_white h2{
+    text-align: center;
+    font-weight: 500;
+    font-size: 36px;
+    margin: 50px 0;
+    color:var(--negro)
+}
+
+.container_spot {
+    /* border: 2px solid black; */
+    width: 960px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items:center;
+}
+
+.shop_create {
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    color: var(--blanco);
+
+}
+.shop_create h2{
+    font-size: 48px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+.shop_create p{
+    font-size: 20px;
+    font-weight: 300;
+    margin: 30px 0;
+}
+.shop_create_label{
+    width: 100%;
+    height: 50px;
+    background-color: var(--blanco);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 25px;
+    padding:10px;
+}
+.shop_create input {
+    font-size: 16px;
+    border: none;
+}
+.shop_img {
+    width: 50%;
+}
+/*tarjetas card*/
+.card_container{
+    width:1200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.card{
+    width: 500px;
+    height: 300px;
+    border: 1px solid var(--azulClaro);
+    border-radius: 10px;
+    padding: 30px;
+    margin: 40px 10px;
+}
+.card p{
+    margin: 20px 0;
+}
+.card img{
+    margin: 30px 0;
+    padding:10px;
+    background-color: var(--azulClaro);
+    border-radius: 50%;
+}
+/*lista chequeos*/
+.list_checket{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:flex-start;
+    margin:20px;
+}
+.list_checket h2{
+    font-size: 25px;
+    text-align: left;
+}
+.list_checket a{
+    margin-top: 50px;
+}
+.list_item{
+    list-style-image: url("/img/cheque.png");
+    padding: 18px 5px;
+}
+.card_container_hi{
+        width:1200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.card_container_hi img{
+    margin: 100px;
+}
+/*pie pagina*/
+.pie_pagina {
+    background-color: var(--azulOscuro);
+    height: 160px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedor_pie_pagina {
+    width: 960px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: var(--blanco);
+}
+
+.pie_pagina_lista {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.pie_pagina_item {
+    filter: invert(100%);
+    margin: 0 10px;
+}
+
+.pie_pagina_item a img {
+    height: 20px;
+}
